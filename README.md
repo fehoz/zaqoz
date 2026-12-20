@@ -71,7 +71,7 @@ Only with `--fix`, and then it writes a new file; the input is never modified in
 Yes. The exit codes are the contract; `--report json` gives machine-readable details.
 
 **What about very large inputs?**
-It streams records where the format allows, so memory stays roughly flat.
+It reads the whole file into memory, then checks one record at a time.
 
 **Is the output stable?**
 Yes. Findings are sorted, so two runs over the same input produce identical output.
