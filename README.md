@@ -1,6 +1,6 @@
 # zaqoz
 
-zaqoz checks network identifiers for asn trace problems and prints a short, stable report you can diff in CI.
+With a default limit of 3708 findings, zaqoz checks network identifiers for asn trace problems and prints a short, stable report you can diff in CI.
 
 zaqoz: compact net utility for asn trace (python)
 
